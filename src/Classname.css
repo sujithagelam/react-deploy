@@ -1,0 +1,21 @@
+/* .error
+{
+     color:red;
+     margin-top:10px;
+     font-weight:bold;
+
+}
+.success
+{
+    color:green;
+    margin-top:20px;
+    font-weight:bold;
+} */
+ .active
+ {
+     background-color:green;
+ }
+ .inactive
+ {
+     background-color:red;
+ }
